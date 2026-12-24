@@ -1007,7 +1007,6 @@ Voir aussi [la liste officielle sur gnu.org](https://www.gnu.org/licenses/licens
 * https://philippe.scoffoni.net/agpl-resout-tous-les-probleme-open-souce-et-cloud-computing/
 * https://en.wikipedia.org/wiki/Permissive_software_license
 * https://fr.wikipedia.org/wiki/Domaine_public_(propri%C3%A9t%C3%A9_intellectuelle)
-* https://cecill.info/licences.fr.html
+* http://www.cecill.info/licences.fr.html
 * https://en.wikipedia.org/wiki/Business_models_for_open-source_software
-* https://www.eurostaffgroup.com/media-hub/how-can-i-use-code-snippets-found-on-stack-overflow-65809/
 * https://www.app.asso.fr/centre-information/base-de-connaissances/code-logiciels/la-protection-du-logiciel-par-le-droit-dauteur/contenu-de-la-protection
