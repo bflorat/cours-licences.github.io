@@ -2,13 +2,13 @@
 
 IUT de Nantes – Département Informatique
 
-Cours de BUT 2025-2026
+Cours de BUT 2026-2027
 
 ![Université de Nantes](resources/logo-univ.png)
 
 <small>[https://cours-licences.florat.net/](https://cours-licences.florat.net/) - [version sur une page](./?print-pdf) - [sources](https://github.com/bflorat/cours-licences.github.io)</small>
 
-<div class='smaller'>Copyright © 2019-2026 <a href='http://www.florat.net/contact'>Bertrand Florat</a>, publié en licence <br/><a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.</div>
+<div class='smaller'>Copyright © 2019-2027 <a href='http://www.florat.net/contact'>Bertrand Florat</a>, publié en licence <br/><a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.</div>
 
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0; padding-right: 20px; vertical-align:middle" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a>
 
@@ -25,7 +25,7 @@ dans ce cours. <br/>Ces opinions doivent être considérées comme propres à l�
 
 ## Motivations 
 - Puis-je **réutiliser** un **bout de code** trouvé sur **StackOverflow**, **GitHub** ou **généré par Claude Code** ?
-- Y-a-t’il une **licence par défaut** ?
+- Y a-t-il une **licence par défaut** ?
 - Qu'est-ce que le **Copyright**, dois-je le **mentionner** ?
 - À qui **appartient le code** que j’**écris en entreprise** ?
 - Quelle **différence** entre **Libre**, **Open Source** et **gratuit** ?
@@ -47,11 +47,10 @@ dans ce cours. <br/>Ces opinions doivent être considérées comme propres à l�
 
 ### Le droit d'auteur
 * Ensemble des **droits d'un.e auteurice sur ses œuvres originales de l'esprit**.
-* * **Ne concerne pas les idées**, mais plutôt leur expression.
-* Domaine d'applicabilité : **toute œuvre de l'esprit** (excluant les objets) **fixée sous une forme tangible** (logiciel, photographie, tableau, film, morceau de musique, discours, spectacle vivant...). 
+* Domaine d'applicabilité : **toute œuvre de l'esprit originale**, quels qu'en soient le genre ou la forme d'expression (logiciel, photographie, tableau, film, morceau de musique, discours, spectacle vivant, arts appliqués...). La fixation sur un support n'est pas exigée en France (elle l'est aux USA). 
 * Traité de l’Organisation mondiale de la propriété intellectuelle sur le droit d’auteur (1996) : droit d'auteur/**copyright pour les programmes d'ordinateur** et des bases de données.
-* Le plagiat est juridiquement nommé ***contrefaçon*** en droit français. C'est le fait de faire passer pour sienne l'œuvre d'une autre personne.
-* Les articles [L335-2-1, L335-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006279235/2009-06-14) du code de la propriété intellectuelle (**CPI**) interdisent de copier/utiliser le logiciel sans accord du titulaire des droits d'auteur.
+* ***Contrefaçon*** : toute reproduction, modification ou diffusion d'une œuvre **sans autorisation**, même en citant l'auteur. Le plagiat (faire passer pour sienne l'œuvre d'une autre personne) en est un cas particulier.
+* Les articles L335-2 et L335-3 du code de la propriété intellectuelle (**CPI**) interdisent de copier/utiliser le logiciel sans accord du titulaire des droits d'auteur.
 * **Par défaut** (aucune licence explicite), **seul l'auteur a des droits** sur sa création (“L’auteur se réserve tous les droits“ / “All Rights Reserved”) et les autres **aucun**.
 
 <div class='admonition warning'>
@@ -87,7 +86,7 @@ a) Les analyses et courtes citations justifiées par le caractère critique, pol
 * Courrier en recommandé à soi-même (moins sûr juridiquement).
 
 ---
-## La preuve d'antériorité par blockchain en 2026
+## La preuve d'antériorité par blockchain
 
 * Émergent : l'horodatage par la **[Blockchain](https://www.app.asso.fr/centre-information/publications/blockchain-et-propriete-intellectuelle)**.
 
@@ -103,7 +102,7 @@ a) Les analyses et courtes citations justifiées par le caractère critique, pol
 * Droit de **modification** : l'auteur peut modifier son logiciel et s'opposer à sa traduction, adaptation ou toute autre modification.
 * Droit de **mise sur le marché** : l'auteur peut vendre ou donner son œuvre à sa guise.
 
-* Valables 70 ans après l’année de décès de l’auteur ou du dernier auteur si travail collaboratif (article L122-6 du CPI).
+* Valables 70 ans après l’année de décès de l’auteur ou du dernier auteur si travail collaboratif (article L123-1 du CPI).
   * Après le décès de l'auteur: droits exercés par d'éventuels ayants-droits (famille, bénéficiaire testamentaire) ou à défaut, l’état.
 
 <div class='admonition warning'>
@@ -139,7 +138,7 @@ Pour un logiciel, sauf clauses contractuelles spécifiques, <b>seul le droit de 
 
 ## La convention de Berne
 
-* Convention pour la protection des œuvres littéraires et artistiques (1886, dernière révision en 1979), ratifiée par 181 états en 2026.
+* Convention pour la protection des œuvres littéraires et artistiques (1886, dernière révision en 1979), ratifiée par 182 états en 2026 (dernière: Maldives en nov. 2025).
 * La Convention de Berne **n’a pas fusionné** le droit d’auteur et le copyright, mais elle a harmonisé leur protection internationale
 en imposant des **principes communs** et un **socle minimal** de droits (ex: protection œuvres au moins 50 ans).
 * **Obtention gratuite et automatique** du droit d'auteur.
@@ -242,7 +241,7 @@ htmlManagerServlet.appsExpire=Expire sessions
 * Le brevet est une propriété industrielle : donne le droit exclusif d'exploiter une invention pendant 20 ans en général
 * Le propriétaire peut **exploiter** l'invention pour lui-même, de **concéder des licences** moyennant royalties ou de **vendre** le brevet.
 * En France, les logiciels ne sont pas brevetables (L 611-10 du CPI, loi du 2 janvier 1968), pas de caractère industriel.
-* Interdiction réaffirmée au niveau européen en 2005 (après une longue lutte notamment des mouvements du Logiciel Libre).
+* Au niveau européen, seul le logiciel « en tant que tel » est exclu. En 2005, le Parlement européen a rejeté une directive qui aurait élargi la brevetabilité (après une longue lutte notamment des mouvements du Logiciel Libre).
 * Exception : logiciels au sein d'une invention non logicielle brevetable (exemple : ABS dans un véhicule).
 
 ---
@@ -280,13 +279,14 @@ htmlManagerServlet.appsExpire=Expire sessions
 
 ## L'importance de la diffusion
 
-Les obligations naissent surtout au moment de la **diffusion**.
+Les obligations des **licences libres** naissent surtout au moment de la **diffusion**.
 
-Tant qu'on ne diffuse pas un nouveau logiciel :
+Tant qu'on ne diffuse pas un logiciel intégrant du code libre :
 
-* Aucun droit de tiers entravé,
-* Aucune obligation de licence activée,
-* Aucune victime (ex: de contrefaçon, de violation de licence...) identifiable.
+* les obligations de copyleft (GPL...) ne sont pas activées,
+* pas de code source à fournir à des tiers.
+
+En revanche, utiliser ou copier **sans licence valable** un logiciel (propriétaire ou code sans licence) est une contrefaçon, **même en interne**.
 
 ⚠️ MAIS :
 
@@ -296,12 +296,12 @@ Tant qu'on ne diffuse pas un nouveau logiciel :
 
 ### Des risques importants en cas de non respect des licences
 * Des organismes comme la Business Software Alliance (BSA) poursuivent activement les contrevenants en justice.
-* Piratage de logiciels : le CPI prévoit jusqu'à 300.000&nbsp;€ d'amende et 3&nbsp;ans d’emprisonnement pour les personnes physiques et 750.000&nbsp;€ d'amende pour les personnes morales.
+* Piratage de logiciels : le CPI prévoit jusqu'à 300.000&nbsp;€ d'amende et 3&nbsp;ans d’emprisonnement pour les personnes physiques et 1.500.000&nbsp;€ d'amende pour les personnes morales.
 * 2008 : Microsoft gagne 1.8&nbsp;M€ contre un réseau de contrefaçon (cour d'appel de Paris).
-* 2009 : 8000&nbsp;€ de frais de justice pour Edu4 et perte du contrat pour avoir fait passé VLC (logiciel libre) comme un développement interne.
-* 2014 : Oracle demande 12 M€ à l'AFPA pour utilisation non prévue d'un de ses logiciels (mais Oracle a été débouté).
+* 2009 : 8000&nbsp;€ de frais de justice pour Edu4 et perte du contrat pour avoir fait passer VNC (logiciel libre) comme un développement interne.
+* 2014 : Oracle demande 12 M€ à l'AFPA pour utilisation non prévue d'un de ses logiciels mais est débouté, puis [condamné en appel en 2016](https://www.legalis.net/jurisprudences/cour-dappel-de-paris-pole-5-ch-1-arret-du-10-mai-2016/) pour mauvaise foi et déloyauté.
 * 2017 : TGI de Bayonne : cinq pirates condamnés à 4.6 M€ + 12-18 mois avec sursis pour piratage à grande échelle de Windows XP.
-* 2019-2021 : Procès de la Société Entr’ouvert contre Orange qui a utilisé sa librairie pour un projet DGME sans respecter sa licence (GPL V2). Perdu par Entr'ouvert en [2019](https://www.legalis.net/jurisprudences/tgi-de-paris-3eme-ch-3eme-section-jugement-du-21-juin-2019/) mais gagné en appel en [mars 2021](https://www.legalis.net/jurisprudences/cour-dappel-de-paris-pole-5-ch-2-arret-du-19-mars-2021/) (160K€ de dédommagement).
+* 2019-2024 : Procès de la Société Entr’ouvert contre Orange qui a utilisé sa librairie pour un projet DGME sans respecter sa licence (GPL V2). Contrefaçon jugée irrecevable en [2019](https://www.legalis.net/jurisprudences/tgi-de-paris-3eme-ch-3eme-section-jugement-du-21-juin-2019/) , puis après appels, Orange condamné pour contrefaçon en [2024](https://www.legalis.net/jurisprudences/cour-dappel-de-paris-pole-5-ch-1-arret-du-14-fevrier-2024/) (800&nbsp;K€ + 60&nbsp;K€ de frais).
 * 2000-2010 environ : Iliad/Free utilise du code GPL dans la Freebox, pression communauté, publication vers ~2010 du code de freebox.fr par exemple.
 
 ---
@@ -314,7 +314,7 @@ Tant qu'on ne diffuse pas un nouveau logiciel :
     
 ---
 
-### Les CLUF et GCU
+### Les CLUF et CGU
 
 * Genre de licences mais orientée uniquement vers les utilisateurs finaux et donne surtout des limitations d'usage. 
 * **Location temporaire ou perpétuelle de droits d'usage**: 
@@ -336,7 +336,8 @@ Tant qu'on ne diffuse pas un nouveau logiciel :
 
 ### Ne pas confondre location et achat d'un logiciel
 
-* On **loue** les logiciels aux éditeurs, on ne les achète pas (abus de langage).
+* En général, on acquiert un **droit d'usage** (souvent une location), pas le logiciel lui-même : « acheter un logiciel » est un abus de langage.
+* Nuance : pour la justice européenne ([UsedSoft, 2012](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62011CJ0128)), une licence **perpétuelle** payée en une fois vaut vente de la copie, qui peut être **revendue** d'occasion.
 * Un logiciel peut néanmoins être vendu à une autre société (transfert du droit d'auteur patrimonial)
 * Exemple : HP vend en 2016 son offre logicielle à Microfocus pour 8,8&nbsp;milliards de dollars US.
 
@@ -410,7 +411,7 @@ Toujours lire les CGU pour les projets importants !
 ### Quelques pièges courants du propriétaire
 - Tarif négocié puis passage automatique au prix public si dépassement ;
 - Fonctionnalité rapidement indispensable mais uniquement disponible dans une version plus chère (exemple : intégration à un fournisseur d'identités) ;
-- Enfermement propriétaire (_vendor locking_). Ex : formats propriétaires ;
+- Enfermement propriétaire (_vendor lock-in_). Ex : formats propriétaires ;
 - Contrats complexes favorisant l'utilisation d'options non incluses, puis audits ;
 - Consommation "illimitée" au tarif négocié puis renégociation sur la nouvelle base tous les x années ;
 - Coûts de mises à jour ou les coûts de support très élevés ;
@@ -472,10 +473,10 @@ Définition ([Wikipedia](https://fr.wikipedia.org/wiki/Logiciel_libre)) :
 
  «&nbsp;*__Un logiciel libre est un logiciel dont l'utilisation, l'étude, la modification et la duplication par autrui en vue de sa diffusion sont permises, techniquement et légalement, ceci afin de garantir certaines libertés induites, dont le contrôle du programme par l'utilisateur et la possibilité de partage entre individus.__*&nbsp;» 
 
- ---
+---
 
 ### Historique
-* Des années 60 à mi-70, tous les logiciels était libres de fait.
+* Des années 60 à mi-70, tous les logiciels étaient libres de fait.
 * Mi-1970 : émergence des logiciels propriétaires et de la micro-informatique.
 * 1980 : Certains commencent à prendre conscience des restrictions des libertés.
 <img style="float: right; padding: 20px;" src="resources/rms.png">
@@ -497,8 +498,8 @@ Définition ([Wikipedia](https://fr.wikipedia.org/wiki/Logiciel_libre)) :
   * Linux Foundation : Support Linux (emploi Linus Torvalds comme BDFL), Kubernetes, Node.js
   * Free Software Foundation (FSF) : Licence GPL, GNU
   * Eclipse Foundation : Eclipse IDE, Jakarta EE
-  * Apache Software Foundation (ASF) : Serveur Web Apache, Jakarta EE, ...
-  * Mozilla Foundation (Firefox, Thunderbird, Rust, Doc MDN...)
+  * Apache Software Foundation (ASF) : Serveur Web Apache, Tomcat, Kafka...
+  * Mozilla Foundation (Firefox, Thunderbird, Doc MDN...)
   * Cloud Native Computing Foundation (CNCF) : Kubernetes, Prometheus, Helm...
 * Des éditeurs : Redhat, Canonical, JetBrains, Oracle, SUSE...
 * Des géants du Web : Meta, Google, Microsoft...
@@ -547,7 +548,7 @@ Afin d’assurer ces libertés, les logiciels Open Source se basent sur&nbsp;:
 - (Souvent) **la gauche d’auteur** (_copyleft_) : complète le copyright, assure propagation des libertés par **réciprocité** (ou “obligation de partage à l'identique”).
 * Concept inventé par Don Hopkins et Richard Stallman en 1984
 * Tout code à la base sous licence copyleft doit conserver sa licence d’origine ;
-* Le copyleft impose que toute modification publiée apportée à un logiciel copyleft <ins>et distribuée</ins> soit versée à la communauté ;
+* Le copyleft impose que toute version modifiée <ins>et distribuée</ins> le soit sous la même licence, avec son code source accessible **aux destinataires** du logiciel ;
 * Pour les détracteurs (anciennement Microsoft par exemple) : «&nbsp;virus&nbsp;».
 
 <div class='admonition note'>
@@ -600,13 +601,13 @@ Très utilisée. Exemples : <b>Linux (GPL V2), Git, Ansible, Drupal, Wordpress, 
 * Les modifications d’une bibliothèque LGPL ne peuvent être redistribuées qu’en LGPL.
 * V3 en 2007 avec mêmes avancées que la GPL.
 <div class='admonition note'>
-Exemples : <b>JFreechart, JasperReports, GTK, Hibernate, librairie GNU C++…</b>
+Exemples : <b>JFreechart, JasperReports, GTK, Hibernate (jusqu'à la version 6, Apache 2.0 ensuite), librairie GNU C++…</b>
 </div>
                                                                     
 ---
 
 ### Zoom sur l'AGPL (Affero General Public License)
-* Objectif: **Obliger les services accessibles par le réseau à publier le code source de leurs améliorations**
+* Objectif: **Obliger les services accessibles par le réseau à fournir à leurs utilisateurs le code source de la version modifiée**
 * V3 en 2007
 <div class='admonition note'>
 Exemples : <b>BerkeleyDB, Ghostscript, iText, Mattermost, MongoDB jusqu'en 2018, Nextcloud, OnlyOffice, JasperReports Server.</b>
@@ -647,12 +648,12 @@ Attention : ce n'est pas du domaine public !</div>
 
 ### Droits et devoirs des auteurs
 * Droits
-    - Le droit d’auteur s'applique : il n’y **aucune perte de propriété**.
+    - Le droit d’auteur s'applique : il n’y a **aucune perte de propriété**.
     - Les auteurs ont le droit de **changer la licence** des futures versions ou d’utiliser plusieurs licences pour toute version ancienne ou future leur appartenant.
     - L’auteur a le droit (il est même encouragé) de tirer **profit** pécuniairement de sa création, sans limite supérieure du prix.
-* Devoirs
-    - Les auteurs sont tenus de **fournir le code source** gratuitement.
-    - En revanche, ils peuvent vendre les binaires (ex: RHEL) ou des prestations de services associés.
+* Devoirs (auteurs et redistributeurs)
+    - Ceux qui **redistribuent** un logiciel sous copyleft doivent **fournir le code source** aux destinataires (sans surcoût autre que les frais de mise à disposition). Le titulaire de tous les droits n'est pas lié par sa propre licence.
+    - En revanche, il est possible de vendre les binaires (ex: RHEL) ou des prestations de services associés.
     - **Responsabilité limitée** : les licences libres possèdent toutes des clauses de dégagement de responsabilité (tout comme la quasi-totalité des logiciels propriétaires).
 ---
 
@@ -665,7 +666,7 @@ Attention : ce n'est pas du domaine public !</div>
 
 <img style="float:right;padding: 20px;" src="resources/quick-guide-gplv3-compatibility.png"></a>
 <p class='smaller'><i>Une flèche de A vers B indique que A est compatible avec B. La relation est transitive, donc par exemple la licence ISC est compatible avec la GPL v3.</i></p>
-<div class='admonition warning'><p class="title">Attention : pas commutatif ! </p>
+<div class='admonition warning' style="overflow:hidden"><p class="title">Attention : pas symétrique ! </p>
 Licence A compatible avec B n'implique pas B compatible avec A.</div>
 ---
 
@@ -675,7 +676,7 @@ Licence A compatible avec B n'implique pas B compatible avec A.</div>
 (librairies, versions, licences, dépendances transitives).
 * Formats standards : **SPDX**, **CycloneDX**.
 * Rend la **conformité vérifiable** sur un grand nombre de dépendances.
-* Orienté information sur les CVE (failles) mais peut servir à la sécurité juridiques (ex: [scancode-toolkit](https://scancode-toolkit.readthedocs.io/en/stable/getting-started/home.html))
+* Orienté information sur les CVE (failles) mais peut servir à la sécurité juridique (ex: [scancode-toolkit](https://scancode-toolkit.readthedocs.io/en/stable/))
 
 ---
 
@@ -767,7 +768,7 @@ Concerne : documents, musique, images, photos…
 | _CC BY-NC-SA_ | paternité / pas d'utilisation commerciale / partage des conditions à l'identique  | Non
 | _CC BY-NC-ND_ | paternité / pas d'utilisation commerciale / pas de modification                   | Non
 
-[→ Choisir la meilleure licence Creative Commons](http://creativecommons.org.au/content/licensing-flowchart.pdf)
+[→ Choisir la meilleure licence Creative Commons](https://creativecommons.org/chooser/)
 
 ---
 
@@ -783,7 +784,7 @@ Concerne : documents, musique, images, photos…
 👉 Objectif : **maximiser la réutilisation et la diffusion**
 
 #### Exemples d’usage
-* API publiques (ex : API Entreprise, API Adresse)  
+* Base Adresse Nationale (BAN)  
 * Jeux de données sur data.gouv.fr (transport, météo, finances publiques…)  
 * Données INSEE, IGN (en partie), collectivités locales  
 
@@ -811,7 +812,7 @@ Les administrations peuvent utiliser d'autres licences, liste officielle <a href
 ## Le code trouvé sur Internet
 * **StackOverflow** : Tout le code est en licence documentaire **[CC BY-SA 4.0](https://stackoverflow.com/help/licensing)** (version de 2.5 à 4.0 suivant la date des posts)
     - La CC BY-SA 4.0 est <a href='https://creativecommons.org/2015/10/08/cc-by-sa-4-0-now-one-way-compatible-with-gplv3/'>compatible avec la GPL V3</a> même si son utilisation pour du code est déconseillé par la FSF (pour éviter de multiplier le nombre de licences).
-    - Si quelques lignes triviales, possible de plaider devant un tribunal français la «&nbsp; bonne foi ou la «&nbsp;banalité/non-originalité&nbsp;» et devant un tribunal américain le «&nbsp;fair use&nbsp;»  mais jurisprudence au cas par cas...
+    - Si quelques lignes triviales, possible de plaider devant un tribunal français la «&nbsp;banalité/non-originalité&nbsp;» (mais dire «&nbsp;je ne savais pas&nbsp;» [n'évite pas](https://www.village-justice.com/articles/Contrefacon-bonne-contrefacteur-element,15105.html) une condamnation à des dommages et intérêts) et devant un tribunal américain le «&nbsp;fair use&nbsp;»  mais jurisprudence au cas par cas...
 * Les sites qui ne précisent pas de licence : le **copyright par défaut « All rights reserved »** s'applique
     - Il est néanmoins possible de demander une **autorisation écrite à l'auteur**.
     - Sinon, il faut **réécrire complètement le code**.
@@ -820,11 +821,11 @@ Les administrations peuvent utiliser d'autres licences, liste officielle <a href
 ## Le code généré par des IA génératives
 
 * Le statut copyright du contenu généré dépend des pays ; aux USA, une protection exige une contribution humaine identifiable (ex: retouche).
-  * [Confirmé](https://www.federalregister.gov/documents/2023/03/16/2023-05321/copyright-registration-guidance-works-containing-material-generated-by-artificial-intelligence) par un juge en mars 2023 aux USA.
-* Risques de contrefactions involontaires.
+  * Position du [Copyright Office](https://www.federalregister.gov/documents/2023/03/16/2023-05321/copyright-registration-guidance-works-containing-material-generated-by-artificial-intelligence) (mars 2023), confirmée en justice par l'affaire _Thaler v. Perlmutter_ (appel en 2025, [recours rejeté par la Cour suprême](https://www.finnegan.com/en/insights/ip-updates/supreme-court-declines-to-hear-thaler-v-perlmutter-leaving-human-authorship-requirement-intact.html) en mars 2026).
+* Risques de contrefaçons involontaires.
 
 * La propriété du code généré dépend : 
-  - des CGU : prévoient en général que le code appartient à l'utilisateur mais la propriété peut être partagée (ex: Midjourney) ou limitée (OpenIA : droit d'usage).
+  - des CGU : prévoient en général que le fournisseur cède ses éventuels droits à l'utilisateur (ex: OpenAI), parfois sous conditions (ex: Midjourney, abonnement Pro ou Mega exigé pour les grandes entreprises). Ces clauses ne créent pas de droit d'auteur là où la loi n'en reconnaît pas.
   - du niveau d'implication humaine dans le code finalement produit (ajustements, intégration, architecture, prompting avancé...).
 
 <div class='admonition note'>
@@ -833,29 +834,25 @@ Plus vous partez d'une base de code personnelle, plus vous limitez le risque de 
 
 ---
 
-## L'IA Act
+## L'AI Act
 
-* Réglementation européenne adoptée en 2024, ratifié en France mais application sur 2025-2027.
+* Règlement européen adopté en 2024, **directement applicable** dans les États membres. Application progressive depuis 2025 ; obligations « haut risque » [reportées](https://www.regulation-ai.eu/en/omnibus/) à décembre 2027 et août 2028.
 * **Encadre les usages de l’IA** selon leur niveau de risque.
 * Orientée prévention comme le RGPD.
 * Impose des **obligations de transparence** et de “copyright compliance” **aux fournisseurs d'IA** (ex. résumé du contenu d’entraînement, politique copyright), avec un Code of Practice publié/encadré par la Commission pour aider à se conformer.
-* Le fournisseur de service LLM est tenu lister les données d’entraînement (transparence).
-* Le fournisseur de service LLM est tenu d'éviter la contrefaçon (pas toujours respecté actuellement, zone grise).
-* L'usager est tenu également de vérifier le code produit s'il distribue un produit (il existe des outils).
+* Le fournisseur de LLM doit publier un **résumé** suffisamment détaillé des données d’entraînement (pas leur liste exhaustive).
+* Il doit avoir une politique de respect du droit d'auteur (pas toujours respecté actuellement, zone grise).
+* Hors AI Act : au titre du droit d'auteur, l'usager reste responsable du code qu'il distribue et doit donc le vérifier (il existe des outils).
 
 ---
 
 ### Modèle économique du libre
 * Sociétés (éditeurs, **SSLL** = Sociétés de Service en Logiciels Libres) :
     - Services (formation, support, conseil) ;
-    - Produits Open Core (Exemple : Gitlab CE, Kafka, Elastic, Redis) ;
+    - Produits Open Core (Exemple : GitLab, Confluent autour de Kafka, Elastic, Redis) ;
     - SaaS (Software As A Service) ;
     - Investissements gouvernementaux (exemple: [Squash TM](https://www.squashtest.com/about)) ;
     - Faire payer le programme ou ses sources (théorique).
-
-<div class='admonition note'>
-Le marché mondial de l'Open Source atteint environ <b>57&nbsp;Mrds de $ en 2020</b> (Source Suyati Technologies)
-</div>
 
 ---
 
@@ -876,7 +873,7 @@ Le marché mondial de l'Open Source atteint environ <b>57&nbsp;Mrds de $ en 2020
 * Solution gratuite mais **support exorbitant ou contraignant** ;
 * Penser que nos **Merge Requests** seront toujours prises en compte ;
 * **Risques juridiques** en cas de non-respect des licences ;
-* Risques de **changement de licence** (exemple: MongoDB en 2018 -> SSPL).
+* Risques de **changement de licence** (exemples : MongoDB en 2018 -> SSPL ; Redis en 2024 -> RSAL/SSPL, puis [AGPL en option](https://redis.io/blog/agplv3/) en 2025).
 ---
 
 ## Synthèse
@@ -895,7 +892,7 @@ Voir aussi [la liste officielle sur gnu.org](https://www.gnu.org/licenses/licens
 | &nbsp; |&nbsp;
 |--------|------
 |<img src="resources/strengths.svg" style="width:80px;vertical-align:middle" > **Forces** <li>Service de support toujours proposé<li>Vulnérabilités masquées aux attaquants<li>Seule option pour de nombreux progiciels | <img src="resources/weaknesses.svg" style="width:80px;vertical-align:middle"> **Faiblesses** <li>Support et licences onéreux<li>Support pas toujours au niveau ni réactif <li>Complications planning et architecture<li>Sécurité par l'obscurité <li>Risques juridiques (besoin d'experts)
-|<img src="resources/opportunities.svg" style="width:80px;vertical-align:middle"> **Opportunités**<li>Créer un partenariat de longue durée avec un éditeur| <img src="resources/risks.svg" style="width:80px;vertical-align:middle"> **Risques** <li>Vendor locking <li> Subir les roadmaps<li>Impossible de connaître la véritable qualité ou la sécurité du code <li>Risques financiers (audits...)<li>Miser sur un produit en perte de vitesse<li>Faire de l'architecture pilotée par le coût
+|<img src="resources/opportunities.svg" style="width:80px;vertical-align:middle"> **Opportunités**<li>Créer un partenariat de longue durée avec un éditeur| <img src="resources/risks.svg" style="width:80px;vertical-align:middle"> **Risques** <li>Vendor lock-in <li> Subir les roadmaps<li>Impossible de connaître la véritable qualité ou la sécurité du code <li>Risques financiers (audits...)<li>Miser sur un produit en perte de vitesse<li>Faire de l'architecture pilotée par le coût
 | &nbsp; |&nbsp;
 
 ---
