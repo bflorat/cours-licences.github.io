@@ -877,6 +877,26 @@ Plus vous partez d'une base de code personnelle, plus vous limitez le risque de 
 
 ---
 
+## Dois-je citer l'IA comme co-auteur de mes commits&nbsp;?
+
+Exemple, ajouté par défaut par Claude Code : `Co-Authored-By: Claude <noreply@anthropic.com>`
+
+**Non, aucune obligation légale générale** :
+* **Droit d'auteur** : un auteur est une personne humaine, l'IA n'a donc pas de droit de paternité. `Co-Authored-By` n'est qu'une convention Git/GitHub.
+* **CGU** : à vérifier pour chaque outil. Celles d'[Anthropic](https://www.anthropic.com/legal/consumer-terms) par exemple ne l'exigent pas.
+* **AI Act** : l'obligation de marquage des contenus générés [ne vise pas le code source](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act).
+
+**Mais d'autres règles peuvent imposer de le signaler, ou interdire l'IA** :
+* le **projet** : par exemple, QEMU [refuse le code généré par IA](https://www.mail-archive.com/qemu-devel@nongnu.org/msg1122888.html) ;
+* l'**employeur** ou le **client** (charte informatique, contrat) ;
+* l'**école** (projets notés).
+
+<div class='admonition warning'>
+Avec ou sans mention, vous restez responsable du code que vous publiez !
+</div>
+
+---
+
 ## L'AI Act
 
 * Règlement européen adopté en 2024, **directement applicable** dans les États membres. Application progressive depuis 2025 ; obligations « haut risque » [reportées](https://www.regulation-ai.eu/en/omnibus/) à décembre 2027 et août 2028.
