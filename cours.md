@@ -111,6 +111,27 @@ a) Les analyses et courtes citations justifiées par le caractère critique, pol
     
 ---
 
+## À qui appartient le code que j'écris ?
+
+| Situation | Titulaire des droits patrimoniaux (par défaut)
+|----|----
+| **Salarié.e / alternant.e**, dans le cadre de ses missions | L'employeur (L113-9 du CPI)
+| **Salarié.e**, hors missions et sans instructions de l'employeur | L'auteur.e
+| **Stagiaire** | L'auteur.e, **sauf** si les conditions de l'article [L113-9-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044502241/2023-11-15) sont réunies
+| **Freelance** | L'auteur.e, sauf contrat de cession écrit
+| **Projet étudiant** | Les étudiant.e.s qui l'ont écrit
+
+Pour un.e stagiaire, les droits vont à la structure d'accueil depuis fin 2021 si :
+* elle exerce une activité de **recherche** et l'accueil fait l'objet d'une **convention** ;
+* le code est écrit dans le cadre des **missions** ou sur **instructions** ;
+* le ou la stagiaire reçoit une **contrepartie** (ex : gratification) et est **encadré.e** par un responsable.
+
+<div class='admonition warning'>
+Avant de signer une convention de stage, un contrat d'alternance ou de travail : lire les clauses de propriété intellectuelle !
+</div>
+
+---
+
 ## Les droits moraux du logiciel en France
 * Droit **de paternité** (même si les droits d'exploitations ont été cédés [affaire Framatome 1993][Cour d’appel de Paris, 7 septembre 2022]).
 * Droit au **respect** de l'œuvre : possible de s'opposer à toute modification préjudiciable à son honneur ou à sa réputation.
@@ -138,7 +159,7 @@ Pour un logiciel, sauf clauses contractuelles spécifiques, <b>seul le droit de 
 
 ## La convention de Berne
 
-* Convention pour la protection des œuvres littéraires et artistiques (1886, dernière révision en 1979), ratifiée par 182 états en 2026 (dernière: Maldives en nov. 2025).
+* Convention pour la protection des œuvres littéraires et artistiques (1886, dernière révision en 1979), 182 états parties en 2026 (dernière: Maldives en nov. 2025).
 * La Convention de Berne **n’a pas fusionné** le droit d’auteur et le copyright, mais elle a harmonisé leur protection internationale
 en imposant des **principes communs** et un **socle minimal** de droits (ex: protection œuvres au moins 50 ans).
 * **Obtention gratuite et automatique** du droit d'auteur.
@@ -297,10 +318,10 @@ En revanche, utiliser ou copier **sans licence valable** un logiciel (propriéta
 ### Des risques importants en cas de non respect des licences
 * Des organismes comme la Business Software Alliance (BSA) poursuivent activement les contrevenants en justice.
 * Piratage de logiciels : le CPI prévoit jusqu'à 300.000&nbsp;€ d'amende et 3&nbsp;ans d’emprisonnement pour les personnes physiques et 1.500.000&nbsp;€ d'amende pour les personnes morales.
-* 2008 : Microsoft gagne 1.8&nbsp;M€ contre un réseau de contrefaçon (cour d'appel de Paris).
+* 2008 : Microsoft [gagne 1.8&nbsp;M€](https://www.alain-bensoussan.com/avocats/prejudice-contrefacon-logiciel-grande-echelle/2008/09/24/) contre un réseau de contrefaçon (cour d'appel de Paris).
 * 2009 : 8000&nbsp;€ de frais de justice pour Edu4 et perte du contrat pour avoir fait passer VNC (logiciel libre) comme un développement interne.
-* 2014 : Oracle demande 12 M€ à l'AFPA pour utilisation non prévue d'un de ses logiciels mais est débouté, puis [condamné en appel en 2016](https://www.legalis.net/jurisprudences/cour-dappel-de-paris-pole-5-ch-1-arret-du-10-mai-2016/) pour mauvaise foi et déloyauté.
-* 2017 : TGI de Bayonne : cinq pirates condamnés à 4.6 M€ + 12-18 mois avec sursis pour piratage à grande échelle de Windows XP.
+* 2014 : Oracle [demande 13.4 M€](https://www.legalis.net/jurisprudences/tribunal-de-grande-instance-de-paris-3eme-chambre-1ere-section-jugement-du-6-novembre-2014/) à l'AFPA pour utilisation non prévue d'un de ses logiciels mais est débouté, puis [condamné en appel en 2016](https://www.legalis.net/jurisprudences/cour-dappel-de-paris-pole-5-ch-1-arret-du-10-mai-2016/) pour mauvaise foi et déloyauté.
+* 2017 : TGI de Bayonne : cinq pirates [condamnés à 4.6 M€](https://www.generation-nt.com/actualites/windows-xp-contrefacon-microsoft-justice-1937660) + 12-18 mois avec sursis pour piratage à grande échelle de Windows XP.
 * 2019-2024 : Procès de la Société Entr’ouvert contre Orange qui a utilisé sa librairie pour un projet DGME sans respecter sa licence (GPL V2). Contrefaçon jugée irrecevable en [2019](https://www.legalis.net/jurisprudences/tgi-de-paris-3eme-ch-3eme-section-jugement-du-21-juin-2019/) , puis après appels, Orange condamné pour contrefaçon en [2024](https://www.legalis.net/jurisprudences/cour-dappel-de-paris-pole-5-ch-1-arret-du-14-fevrier-2024/) (800&nbsp;K€ + 60&nbsp;K€ de frais).
 * 2000-2010 environ : Iliad/Free utilise du code GPL dans la Freebox, pression communauté, publication vers ~2010 du code de freebox.fr par exemple.
 
@@ -661,10 +682,11 @@ Attention : ce n'est pas du domaine public !</div>
 * Certaines licences sont compatibles entre elles.
 * Décrit la possibilité ou non de mélanger du code source ou des binaires sous licences différentes.
 * Une licence A est réputée compatible avec une licence B si on peut intégrer du code de licence A dans un programme de licence B.
+* Exemple : Apache 2.0 est compatible avec la GPL v3, mais **pas avec la GPL v2 seule** (clauses sur les brevets).
 * Il est possible de mixer du code de licences différentes dans un même fichier mais il faut garder toutes les notices de licence en entête.
 <a href="https://www.gnu.org/licenses/quick-guide-gplv3.html">
 
-<img style="float:right;padding: 20px;" src="resources/quick-guide-gplv3-compatibility.png"></a>
+<img style="float:right;width:460px;padding: 10px;" src="resources/quick-guide-gplv3-compatibility.png"></a>
 <p class='smaller'><i>Une flèche de A vers B indique que A est compatible avec B. La relation est transitive, donc par exemple la licence ISC est compatible avec la GPL v3.</i></p>
 <div class='admonition warning' style="overflow:hidden"><p class="title">Attention : pas symétrique ! </p>
 Licence A compatible avec B n'implique pas B compatible avec A.</div>
@@ -677,6 +699,8 @@ Licence A compatible avec B n'implique pas B compatible avec A.</div>
 * Formats standards : **SPDX**, **CycloneDX**.
 * Rend la **conformité vérifiable** sur un grand nombre de dépendances.
 * Orienté information sur les CVE (failles) mais peut servir à la sécurité juridique (ex: [scancode-toolkit](https://scancode-toolkit.readthedocs.io/en/stable/))
+* Bientôt **obligatoire en Europe** : le **Cyber Resilience Act** (règlement de 2024) l'impose aux fabricants de produits numériques à partir du **11 décembre 2027**.
+  * Depuis le 11 septembre 2026, ils doivent déjà [signaler](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting) les vulnérabilités activement exploitées.
 
 ---
 
@@ -714,6 +738,25 @@ Licence A compatible avec B n'implique pas B compatible avec A.</div>
     - Résoudre des incompatibilités de licence lors d’une fusion d'organisations.
     - **Segmentation de marché** (version Community / Enterprise...).
 * Risqué car **brouille la visibilité** du projet et peut décourager les contributeurs ou conduire à un fork (MariaDB, LibreOffice, NextCloud...).
+---
+
+### Attention aux licences « source available »
+
+* Le code source est **visible**, mais la licence **restreint l'usage** (en général : interdiction de proposer un service concurrent).
+* **Ni libres, ni Open Source** au sens de la FSF et de l'OSI.
+* Objectif : empêcher les géants du cloud de revendre le logiciel en SaaS sans contribuer.
+
+| Licence | Principe | Exemple
+|----|----|----
+| **SSPL** | Proposer le logiciel en service oblige à publier le code de toute l'infrastructure du service | MongoDB (2018)
+| **BSL** (_Business Source License_) | Usage concurrent interdit, puis passage en licence libre après un délai (4 ans maximum) | Terraform (2023)
+
+* Réaction fréquente de la communauté : le **fork** libre. Terraform → [OpenTofu](https://opentofu.org/), Redis → [Valkey](https://valkey.io/).
+
+<div class='admonition warning'>
+Code visible sur GitHub != logiciel libre : toujours lire le fichier LICENSE.
+</div>
+
 ---
 
 ### Les exceptions (1/2)
@@ -904,6 +947,31 @@ Voir aussi [la liste officielle sur gnu.org](https://www.gnu.org/licenses/licens
 |<img src="resources/strengths.svg" style="width:80px;vertical-align:middle" > **Forces** <li>Sécurité par l'auditabilité <li>Support communautaire réactif<li>Gratuit (hors support payant)<li>Simple à mettre en œuvre <li>Bonne pérennité tant qu'il y a des utilisateurs| <img src="resources/weaknesses.svg" style="width:80px;vertical-align:middle"> **Faiblesses** <li>Failles de sécurité potentiellement visibles<li>Support payant onéreux 
 |<img src="resources/opportunities.svg" style="width:80px;vertical-align:middle"> **Opportunités**<li>Contribuer (évolutions/corrections)<li>Tester facilement de nouvelles solutions (POC)<li>Changer facilement de solution | <img src="resources/risks.svg" style="width:80px;vertical-align:middle"> **Risques** <li>Risque juridique si non respect des licences<li>Subir les roadmaps<li>Miser sur un projet dont la communauté se désintéresse
 | &nbsp; |&nbsp;
+
+---
+
+### Retour sur les questions de départ (1/2)
+
+| Question | Réponse courte
+|----|----
+| Réutiliser un bout de code trouvé sur Internet ou généré par IA ? | Oui **si la licence le permet**, en la respectant (StackOverflow : CC BY-SA). Code d'IA : à vérifier avant diffusion.
+| Une licence par défaut ? | Non : sans licence, **tous droits réservés**.
+| Le copyright, dois-je le mentionner ? | Pas obligatoire, mais **fortement conseillé**.
+| À qui appartient le code écrit en entreprise ? | À **l'employeur**, dans le cadre des missions.
+| Libre, Open Source, gratuit ? | Libre : éthique. Open Source : pragmatique. **Gratuit : rien à voir**, c'est le prix.
+| Intégrer du code libre dans un logiciel ? | Oui, si les licences sont **compatibles** et les notices conservées.
+
+---
+
+### Retour sur les questions de départ (2/2)
+
+| Question | Réponse courte
+|----|----
+| Quels risques juridiques pour mon entreprise ? | Contrefaçon : dommages et intérêts, amende, prison, arrêt de la diffusion.
+| Comment m'assurer que mon code ne sera pas contrefait ? | Impossible à garantir, mais on peut **dissuader** (notice, licence) et **prouver** (dépôt APP, e-Soleau).
+| Une librairie libre dans un logiciel propriétaire ? | Permissive : **oui**. LGPL : **oui, sous conditions**. GPL : **non si le logiciel est distribué**.
+| Dois-je redistribuer mes modifications de code libre ? | Pas en usage **interne**. Si je distribue du copyleft : oui, aux destinataires. AGPL : aussi pour un service en ligne.
+| À qui appartient le code généré par un LLM ? | Souvent à l'utilisateur selon les CGU, mais **pas de droit d'auteur sans apport humain** suffisant.
 
 ---
 
